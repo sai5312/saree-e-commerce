@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-maroon-50: #fdf2f2;
+  --color-maroon-100: #fce7e7;
+  --color-maroon-200: #f8cccc;
+  --color-maroon-300: #f1a1a1;
+  --color-maroon-400: #e66b6b;
+  --color-maroon-500: #d73d3d;
+  --color-maroon-600: #c12828;
+  --color-maroon-700: #9d1621;
+  --color-maroon-800: #811419;
+  --color-maroon-900: #6b1115;
+  --color-maroon-950: #3a0809;
+  
+  --color-gold-50: #fffdf5;
+  --color-gold-100: #fefae6;
+  --color-gold-200: #fcf4c9;
+  --color-gold-300: #f9ea88;
+  --color-gold-400: #f4db43;
+  --color-gold-500: #e6c518;
+  --color-gold-600: #c9a227;
+  --color-gold-700: #a07f20;
+  --color-gold-800: #84621e;
+  --color-gold-900: #71511f;
+  --color-gold-950: #422b0f;
+  
+  --color-beige-50: #fdfdf9;
+  --color-beige-100: #faf8f0;
+  --color-beige-200: #f4f1e0;
+  --color-beige-300: #ebe6ca;
+  --color-beige-400: #ddd4a8;
+  --color-beige-500: #ccc088;
+  --color-beige-600: #b8a96b;
+  --color-beige-700: #9b8f57;
+  --color-beige-800: #7f734b;
+  --color-beige-900: #695e3f;
+  --color-beige-950: #3a3220;
+  
+  --color-pastel-pink-50: #fdf2f8;
+  --color-pastel-pink-100: #fce7f3;
+  --color-pastel-pink-200: #fbcfe8;
+  --color-pastel-pink-300: #f9a8d4;
+  --color-pastel-pink-400: #f472b6;
+  --color-pastel-pink-500: #ec4899;
+  --color-pastel-pink-600: #db2777;
+  --color-pastel-pink-700: #be185d;
+  --color-pastel-pink-800: #9d174d;
+  --color-pastel-pink-900: #831843;
+  --color-pastel-pink-950: #500724;
+  
+  --font-family-display: 'Playfair Display', serif;
+  --font-family-body: 'Inter', sans-serif;
+  
+  /* Custom gradient variables */
+  --gradient-primary: linear-gradient(to right, #9d1621, #c9a227);
+  --gradient-hover: linear-gradient(to right, #811419, #a07f20);
+  --gradient-light: linear-gradient(to right, #f1a1a1, #f9ea88);
+}
+
+body {
+  font-family: var(--font-family-body);
+  background-color: theme(colors.gray.50);
+  color: theme(colors.gray.900);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-display);
+}
+
+.btn-primary {
+  background: var(--gradient-primary);
+  color: white;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: 0 2px 8px rgba(157, 22, 33, 0.3);
+}
+
+.btn-primary:hover {
+  background: var(--gradient-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(157, 22, 33, 0.4);
+}
+
+.btn-secondary {
+  background: var(--gradient-light);
+  color: theme(colors.maroon.700);
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: 0 2px 8px rgba(201, 162, 39, 0.2);
+}
+
+.btn-secondary:hover {
+  background: var(--gradient-primary);
+  color: white;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(201, 162, 39, 0.3);
+}
+
+.btn-outline {
+  border: 2px solid transparent;
+  background: linear-gradient(white, white) padding-box, var(--gradient-primary) border-box;
+  color: theme(colors.maroon.700);
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: var(--gradient-primary);
+  color: white;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(157, 22, 33, 0.3);
+}
+
+.card {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border: 1px solid theme(colors.gray.200);
+}
+
+.gradient-text {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 600;
+}
+
+.gradient-bg {
+  background: var(--gradient-primary);
+}
+
+.gradient-bg-light {
+  background: var(--gradient-light);
+}
+
+.gradient-border {
+  border: 2px solid transparent;
+  background: linear-gradient(white, white) padding-box, var(--gradient-primary) border-box;
+}
+
+.gradient-shadow {
+  box-shadow: 0 4px 20px rgba(157, 22, 33, 0.2);
+}
+
+.gradient-hover:hover {
+  background: var(--gradient-primary);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(157, 22, 33, 0.3);
+  transition: all 0.3s ease;
+}
+
+/* Gradient animations */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.gradient-animated {
+  background: linear-gradient(-45deg, #9d1621, #c9a227, #9d1621, #c9a227);
+  background-size: 400% 400%;
+  animation: gradientShift 3s ease infinite;
+}
+
+/* Card with gradient accents */
+.card-gradient {
+  background-color: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border: 1px solid theme(colors.gray.200);
+  position: relative;
+  overflow: hidden;
+}
+
+.card-gradient::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--gradient-primary);
+}
